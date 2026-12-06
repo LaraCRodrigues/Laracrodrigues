@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Front-end`**
 
-Olá! Me chamo **Lara Cibele Rodrigues**, tenho 21 anos e sou apaixonada por tecnologia e desenvolvimento de interfaces.
+Olá! Me chamo **Lara Cibele Rodrigues**, tenho 22 anos e sou apaixonada por tecnologia e desenvolvimento de interfaces.
 
 Concluí o curso técnico em **Análise e Desenvolvimento de Sistemas** pelo **SENAI Lauro de Freitas**, onde tive meu primeiro contato com programação e descobri minha paixão pelo desenvolvimento Front-end e pela criação de interfaces modernas e intuitivas.
 
